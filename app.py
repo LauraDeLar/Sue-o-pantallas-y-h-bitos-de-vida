@@ -200,10 +200,3 @@ with tab2:
 st.markdown("--- ")
 st.markdown("<div style='text-align: center; color: #A0AEC0; font-size: 0.8rem;'>SmartAcademy AI • Diseñado con Streamlit y Scikit-Learn</div>", unsafe_allow_html=True)
 
-
-%%writefile requirements.txt
-streamlit==1.42.0
-pandas==2.2.3
-numpy==1.26.4
-scikit-learn==1.6.0
-joblib==1.4.2
