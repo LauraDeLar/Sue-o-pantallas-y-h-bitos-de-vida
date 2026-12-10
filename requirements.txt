@@ -1,5 +1,8 @@
+# Python Version
+# python_version==3.13.18
+
 streamlit==1.42.0
-pandas==2.2.3
-numpy==1.26.4
-scikit-learn==1.6.0
-joblib==1.4.2
+pandas==2.3.3
+numpy==2.3.5
+scikit-learn==1.6.1
+joblib==1.6.0
